@@ -1,0 +1,9 @@
+this file explains what we want to include in our eval process:
+1. a eval_program folder contains all the required testing code and reference code:
+    1. a [task.jsonl] files contains the task description
+    2. [llm_react.py] is the code that the agents writes
+    3. [answer1.py] is the reference code
+    4. ismatching would be dealt with the eval.py itself
+    5. vlm eval must contains the expected_files in its schema
+    6. vlm must contains the vlm_gt_path which is the folders contain the reference figures having the same name with the expected_files
+2. a log file contains the log file for evaluation process

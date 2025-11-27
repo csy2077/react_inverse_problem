@@ -1,0 +1,55 @@
+models:
+ "deepseek-v3-250324": # model: "gpt-4-turbo"  # or gpt-3.5-turbo
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://ark.cn-beijing.volces.com/api/v3" 
+   api_key: "3794b7c4-1ae3-4be0-9260-a6cc9de9ce11"
+   temperature: 0
+ "deepseek-r1-250528":  
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://ark.cn-beijing.volces.com/api/v3" 
+   api_key: "3794b7c4-1ae3-4be0-9260-a6cc9de9ce11"
+   temperature: 0
+ "Qwen/Qwen3-8B":  
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "http://172.31.51.159:8000/v1"
+   api_key: "not-needed"
+   temperature: 0
+ "gemini-2.5-pro":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://api.whatai.cc/v1"
+   api_key: "sk-A9Kn9aMp2kjXKhzlwYtYOp45RXqnag4J8eonz4nG38I3ktDz"
+   temperature: 0
+ "qwen3-coder-480b-a35b-instruct":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+   api_key: "sk-f99cec8c420c4de3a11d7bf8b579d6e0"
+   temperature: 0
+ "qwen3-max":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+   api_key: "sk-f99cec8c420c4de3a11d7bf8b579d6e0"
+   temperature: 0
+ "Qwen/Qwen3-32B":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "http://172.31.51.159:8001/v1"
+   api_key: "not-needed"
+   temperature: 0
+ "openai/gpt-oss-20b":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "http://172.31.52.6:8080/v1"
+   api_key: "not-needed"
+   temperature: 0
+ "Qwen/Qwen3-Coder-30B-A3B-Instruct":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "http://172.31.51.159:8080/v1"
+   api_key: "not-needed"
+   temperature: 0
+ "microsoft/Phi-4-reasoning-plus":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "http://172.31.52.6:8090/v1"
+   api_key: "not-needed"
+   temperature: 0
+
+   
+
+

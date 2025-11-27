@@ -1,0 +1,11 @@
+models:
+ "deepseek-v3-250324": # model: "gpt-4-turbo"  # or gpt-3.5-turbo
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://ark.cn-beijing.volces.com/api/v3" 
+   api_key: "3794b7c4-1ae3-4be0-9260-a6cc9de9ce11"
+   temperature: 0
+ "deepseek-r1-250528":  
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://ark.cn-beijing.volces.com/api/v3" 
+   api_key: "3794b7c4-1ae3-4be0-9260-a6cc9de9ce11"
+   temperature: 0
