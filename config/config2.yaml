@@ -19,6 +19,11 @@ models:
    base_url: "https://api.whatai.cc/v1"
    api_key: "sk-A9Kn9aMp2kjXKhzlwYtYOp45RXqnag4J8eonz4nG38I3ktDz"
    temperature: 0
+ "gemini-3-pro-preview":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://api.whatai.cc/v1"
+   api_key: "sk-l9Bz6YoNYxaLrVPdPhdhHTvQVOElJoGfncnipg0U0C5aqLzy"
+   temperature: 0
  "qwen3-coder-480b-a35b-instruct":
    api_type: "openai"  # or azure / ollama / groq etc.
    base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
@@ -49,6 +54,12 @@ models:
    base_url: "http://172.31.52.6:8090/v1"
    api_key: "not-needed"
    temperature: 0
+ "deepseek-v3.2":
+   api_type: "openai"  # or azure / ollama / groq etc.
+   base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+   api_key: "sk-f99cec8c420c4de3a11d7bf8b579d6e0"
+   temperature: 0
+
 
    
 

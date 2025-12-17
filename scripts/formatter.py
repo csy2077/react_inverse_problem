@@ -170,6 +170,9 @@ class CodeFormatter(BaseFormatter):
         """
         try:
             # First try to extract code from markdown code blocks
+            print("*"*20)
+            print("raw response", response)
+            print("*"*20)
             code = self._extract_code_from_markdown(response)
             print("code", code)
     
